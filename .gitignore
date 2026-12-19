@@ -1,0 +1,12 @@
+.pio/
+.vscode/
+.env*
+include/local.h
+*.pem
+*.key
+*.log
+*.bin
+*.elf
+*.map
+*.zip
+*.png
